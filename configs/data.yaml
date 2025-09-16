@@ -1,0 +1,28 @@
+paths:
+  source: data/raw/volve.csv
+  field_daily_csv: data/interim/field_daily.csv
+  emd_csv: data/processed/emd_components.csv
+  features_npz: data/processed/features_h14_k28.npz
+
+columns:
+  date: DATEPRD
+  well_name: NPD_WELL_BORE_NAME
+  well_type: WELL_TYPE
+  prod_hrs: ON_STREAM_HRS
+  oil_vol: BORE_OIL_VOL
+  gas_vol: BORE_GAS_VOL
+  water_vol: BORE_WAT_VOL
+  bhp: AVG_DOWNHOLE_PRESSURE
+  bht: AVG_DOWNHOLE_TEMPERATURE
+  dp_tubing: AVG_DP_TUBING
+  thp: AVG_WHP_P
+  tht: AVG_WHT_P
+  choke_size_percentage: DP_CHOKE_SIZE # we use DP_CHOKE_SIZE; AVG_CHOKE_SIZE_P is ignored
+
+rules:
+  keep_well_type: OP
+  tz: UTC
+  min_prod_hrs: 1.0
+  ff_limit_days: 2
+  outlier_mad_k: 5.0
+  min_required_rate_fraction: 0.6

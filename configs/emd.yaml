@@ -1,0 +1,4 @@
+max_imf: 8
+max_siftings: 10
+sd_threshold: 0.2
+keep_top_imfs: 4

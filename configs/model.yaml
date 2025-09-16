@@ -1,0 +1,22 @@
+splits:
+  n_splits: 3
+  min_train_frac: 0.60
+
+model:
+  # capacity bump
+  hidden1: 640
+  hidden2: 320
+  dropout: 0.12          # tiny robustness bump
+
+  activation: gelu
+  lr: 0.0003             # gentler step
+  weight_decay: 0.00025  # a touch more L2
+  batch_size: 64
+  epochs: 700            # more budget
+  patience: 80
+
+  # keep these from your last run
+  loss: huber
+  mc_dropout_T: 75
+  lr_scheduler: true
+  mc_inference: false    # deterministic point forecast

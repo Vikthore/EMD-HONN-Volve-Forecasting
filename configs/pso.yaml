@@ -1,0 +1,16 @@
+enabled: false            # turn PSO on
+swarm_size: 16
+iterations: 12
+
+# We tune only HONN hyperparams here (fast & safe).
+bounds:
+  hidden1: [128, 384]
+  hidden2: [64, 192]
+  dropout: [0.05, 0.25]
+  lr: [0.0001, 0.0015]
+  weight_decay: [0.00001, 0.0005]
+
+objective:
+  # Composite objective: MAE + λ * penalty if coverage below target
+  coverage_target: 0.85
+  coverage_lambda_scale: 0.1

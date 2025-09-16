@@ -1,0 +1,10 @@
+horizon_days: 14
+lags: 35
+roll_windows: [3, 7, 14]
+std_windows: [7, 14]
+aux_lag: 7
+imf_lags: 2
+poly_order: 1
+variance_top_k: 0
+feature_cap: 0
+dedupe_corr_threshold: 0.0

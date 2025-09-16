@@ -1,0 +1,27 @@
+features:
+  - oil_rate_lag1
+  - oil_rate_lag3
+  - oil_rate_lag7
+  - oil_rate_lag14
+  - oil_rate_lag21
+  - oil_rate_lag28
+  - water_rate_lag1
+  - water_rate_lag3
+  - water_rate_lag7
+  - gas_rate_lag1
+  - gas_rate_lag3
+  - gas_rate_lag7
+  - IMF1
+  - IMF1_lag1
+  - IMF2
+  - IMF2_lag1
+  - IMF3
+  - RESIDUAL
+  - oil_rate_roll3
+  - oil_rate_roll7
+  - oil_rate_roll14
+  - oil_rate_std7
+  - oil_rate_std14
+  - gor
+  - wc
+  - uptime

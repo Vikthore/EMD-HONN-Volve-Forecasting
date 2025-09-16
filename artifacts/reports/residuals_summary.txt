@@ -1,0 +1,4 @@
+Residual diagnostics (t+1):
+- Mean error: -124.16
+- Std of error: 153.98
+- Ljung–Box p(10): 3.76e-184 | p(20): 9.51e-268 (p<0.05 ⇒ residual autocorrelation is statistically significant)

@@ -1,0 +1,5 @@
+metrics: [MAE, RMSE, sMAPE, MAPE, Coverage90]
+acceptance:
+  beat_baselines_on: [MAE, RMSE]
+  smape_max: 12.0
+  coverage90_min: 0.85

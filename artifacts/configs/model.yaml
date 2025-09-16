@@ -1,0 +1,17 @@
+model:
+  activation: gelu
+  batch_size: 64
+  dropout: 0.12
+  epochs: 700
+  hidden1: 640
+  hidden2: 320
+  loss: huber
+  lr: 0.0003
+  lr_scheduler: true
+  mc_dropout_T: 75
+  mc_inference: false
+  patience: 80
+  weight_decay: 0.00025
+splits:
+  min_train_frac: 0.6
+  n_splits: 3
