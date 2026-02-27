@@ -398,7 +398,7 @@ All plots are saved to `artifacts/reports/` by `scripts/run_plots.sh`.
 ## License & Attribution
 
 - Volve dataset by **Equinor** (adhere to the dataset’s license terms).  
-- Project code license: *(add your preferred license here)*.
+- Project code license: MIT.
 
 **Citation**  
 > *EMD-HONN Forecasting for Volve Field*. A hybrid empirical mode decomposition + higher-order neural network forecaster with MC-dropout uncertainty, validated against ARIMA and RandomForest baselines. 2025.
